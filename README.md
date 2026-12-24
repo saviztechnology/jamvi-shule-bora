@@ -6,6 +6,26 @@ Jamvi Shule Bora is a web-based School Management System designed to simplify an
 
 The platform provides centralized tools for managing students, teachers, staff, academic activities, school finances, and daily administrative operations.
 
+## Application Screenshots
+
+Explore the Jamvi Shule Bora application interface and its main management modules.
+
+### Main Dashboard
+![Jamvi Shule Bora Dashboard](screenshots/01-dashboard.png)
+
+### Student Management
+![Student Management](screenshots/02-students.jpg)
+
+### Academic Management
+![Academic Management](screenshots/03-academic.jpg)
+
+### Financial Management
+![Financial Management](screenshots/04-finance.jpg)
+
+### Reports
+![School Reports](screenshots/05-reports.jpg)
+
+
 ## Key Features
 
 ### Academic Management
