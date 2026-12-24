@@ -1,0 +1,47 @@
+﻿# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Security certificates
+*.pem
+*.key
+
+# Build and cache files
+coverage/
+*.tsbuildinfo
+.vercel/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary backups
+*.backup
+
+# Source code backup files
+*.bak
+*.bak-*
+*.before-*
+*.fixbackup
+*.emoji-backup
+*.notification-icon-backup
+*.password-reset-backup
+
+# All backup variants
+*backup*
+*.bak*
+*.before-*
